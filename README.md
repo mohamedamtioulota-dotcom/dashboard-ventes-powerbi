@@ -4,7 +4,7 @@
 Analyser les ventes et le profit par région, catégorie et produit.
 
 ## Aperçu
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png.png)
 
 ## Données
 `sales_dataset_powerbi.xlsx` : 100 commandes, de janvier à juin 2023.
